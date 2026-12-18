@@ -1,0 +1,11 @@
+std_msgs/Header header
+string robot_id
+string task_id
+string state
+int32 current_waypoint
+float32 battery
+float32 x
+float32 y
+float32 theta
+float32 linear_velocity
+float32 angular_velocity

@@ -1,0 +1,6 @@
+string task_id
+int32[] waypoint_indices
+float32 speed
+---
+bool success
+string message

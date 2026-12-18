@@ -1,0 +1,25 @@
+# ROS2 colcon
+build/
+install/
+log/
+COLCON_IGNORE
+AMENT_IGNORE
+
+# Python venv
+.venv/
+venv/
+env/
+
+# vscode 缓存
+*.db
+*.db-shm
+*.db-wal
+
+# python 缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 临时文件
+*.tmp
+*.log
